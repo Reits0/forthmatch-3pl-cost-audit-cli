@@ -1,0 +1,4 @@
+site_name: ForthMatch 3PL Cost Audit CLI
+site_url: https://forthmatch-3pl-cost-audit-cli.readthedocs.io/
+nav:
+  - Home: index.md

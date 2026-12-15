@@ -1,0 +1,12 @@
+{
+  "monthly_orders": 2500,
+  "pick_pack_per_order": 3.45,
+  "extra_item_fee": 0.65,
+  "avg_units_per_order": 1.8,
+  "pallets_stored": 28,
+  "storage_per_pallet": 26.0,
+  "avg_shipping_per_order": 6.20,
+  "monthly_minimum": 1000.0,
+  "onboarding_fee": 750.0,
+  "exit_handling_per_pallet": 35.0
+}
