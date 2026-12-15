@@ -1,0 +1,17 @@
+name: 'ForthMatch 3PL Cost & Exit Auditor'
+description: 'Audit ecommerce 3PL fulfillment quotes, monthly minimums, and warehouse switching exit fees in CI.'
+author: 'ForthMatch'
+branding:
+  icon: 'truck'
+  color: 'green'
+inputs:
+  quote-json:
+    description: 'Path to JSON file containing 3PL quote parameters'
+    required: false
+    default: 'sample_quote.json'
+runs:
+  using: 'composite'
+  steps:
+    - name: Run ForthMatch 3PL Cost & Exit Auditor
+      shell: bash
+      run: python3 "${{ github.action_path }}/audit_3pl_quote.py" "${{ inputs.quote-json }}"

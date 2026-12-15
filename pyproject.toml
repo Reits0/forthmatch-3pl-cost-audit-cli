@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forthmatch-3pl-audit"
+version = "1.0.0"
+description = "Audit ecommerce 3PL fulfillment quotes, monthly minimums, and warehouse switching exit fees in CI."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ForthMatch"}]
+keywords = ["ecommerce", "shopify", "ops", "cli"]
+
+[project.urls]
+Homepage = "https://forthmatch.io/tools/3pl-cost-calculator"
+Documentation = "https://forthmatch-3pl-cost-audit-cli.readthedocs.io/en/latest/"
+Repository = "https://github.com/Reits0/forthmatch-3pl-cost-audit-cli"
+
+[project.scripts]
+forthmatch-3pl-audit = "audit_3pl_quote:main"
